@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import py_compile; py_compile.compile\\(''agents.py'', doraise=True\\); py_compile.compile\\(''config.py'', doraise=True\\); py_compile.compile\\(''main.py'', doraise=True\\); print\\(''All files compile OK''\\)\")",
+      "WebFetch(domain:docs.langchain.com)",
+      "WebFetch(domain:pypi.org)",
+      "Bash(python3.12 --version)",
+      "Bash(python3.12 -m venv .venv312)"
+    ]
+  }
+}
